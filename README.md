@@ -8,7 +8,7 @@ ASPIRING SOFTWARE DEVELOPER | PASSIONATE TOWARDS DEVELOPMENT AND OPEN SOURCE | P
 ---
 ## 🛠 Technical Skills
 - **Programming Languages:** Java, Python, C
-- **Web Development:** HTML, CSS, JavaScript, React (basic)  
+- **Web Development:** HTML, CSS, JavaScript, React 
 - **Tools & Platforms:** Git, GitHub, VS Code  
 
 ## 📫 Contact Me
